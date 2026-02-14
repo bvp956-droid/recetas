@@ -39,4 +39,13 @@ HELADOS
 4.Helado de Cafe
 5.Helado de ron con pasas
 
+BEBIDAS
+
+1.Limonada de coco
+2.Soda Saborizada
+3.Malta Alemana
+4.Colibri Morado
+5.Sandia fresa limon
+
+
 
