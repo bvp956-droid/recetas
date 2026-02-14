@@ -23,3 +23,11 @@ PASTAS
 4. Fusilli- Por Brayan
 5. Ñoquis- Por Brayan
 
+CARNES
+
+1.Solomito en salsa bq
+2.Churrasco a la plancha
+3.Pechuga en salsa de champiñones
+4.Cerdo a la naranja
+5.Chuleta Valluna
+
