@@ -8,4 +8,8 @@ Recetas agregadas:
 3. Tarta de manzana - por Mamá
 4. Burritos - Por Brayan
 5. Frijoles rancheros - Por Brayan
+Sopas
+1. Sopa de arroz - Por Brayan
+2. Sopa de verduras - Por Brayan
+3. Sopa de tortilla - Por Brayan
 
