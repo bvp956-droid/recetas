@@ -13,3 +13,6 @@ Sopas
 2. Sopa de verduras - Por Brayan
 3. Sopa de tortilla - Por Brayan
 
+POSTRES ESPECIALES
+6.Flan casero - Por Ana
+
