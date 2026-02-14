@@ -47,5 +47,13 @@ BEBIDAS
 4.Colibri Morado
 5.Sandia fresa limon
 
+COMIDAS RAPIDAS
+
+1.Perro especial
+2.Hamburguesa especial
+3.Pizza Napolitana
+4.Papas especiales
+5.Arepa rellena
+
 
 
