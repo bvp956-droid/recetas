@@ -31,3 +31,12 @@ CARNES
 4.Cerdo a la naranja
 5.Chuleta Valluna
 
+HELADOS
+
+1.Helado de frutos rojos
+2.Helado de temporada
+3.Helado de Limon 
+4.Helado de Cafe
+5.Helado de ron con pasas
+
+
