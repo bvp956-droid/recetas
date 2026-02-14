@@ -16,3 +16,10 @@ Sopas
 POSTRES ESPECIALES
 6.Flan casero - Por Ana
 
+PASTAS
+1. Pasta Pollo- Por Brayan
+2. Pasta a la carbonara- Por Brayan
+3. Lasagna- Por Brayan
+4. Fusilli- Por Brayan
+5. Ñoquis- Por Brayan
+
